@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SweetCrave | Sweets, Snacks & Drinks</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="data:,">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="#home">
+                <i class="fa-solid fa-cake-candles"></i>
+                Sweet<span>Crave</span>
+            </a>
+        </div>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="#home" class="active">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#sweets">Sweets</a>
+
+            <a href="#snacks">Snacks</a>
+
+            <a href="#drinks">Cold Drinks</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <div class="header-icons">
+
+            <!-- Shopping Cart Button -->
+            <button class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cartCount">0</span>
+
+            </button>
+
+            <!-- Mobile Menu -->
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HOME SECTION ================= -->
+
+    <section class="home" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="fa-solid fa-heart"></i>
+                Made with love, served with happiness
+            </span>
+
+            <h1>
+                Life is sweeter<br>
+                with <span>every bite!</span>
+            </h1>
+
+            <p>
+                Discover delicious sweets, crispy snacks and refreshing
+                cold drinks. Your happiness is just one order away!
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#sweets" class="btn">
+                    Explore Menu
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Know More
+                </a>
+
+            </div>
+
+            <div class="hero-info">
+
+                <div>
+                    <i class="fa-solid fa-star"></i>
+                    <span>Fresh & Delicious</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Easy Ordering</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Hero Image Slider -->
+
+        <div class="hero-slider">
+
+            <div class="slider-images" id="sliderImages">
+
+                <div class="slide active">
+
+                    <img src="appy fizz.jpg" alt="Appy Fizz cold drink">
+
+                    <div class="slide-caption">
+                        <h3>Feel The Fizz!</h3>
+                        <p>Refresh your every moment.</p>
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="maza.jpg" alt="Maaza mango drink">
+
+                    <div class="slide-caption">
+                        <h3>Mango Magic!</h3>
+                        <p>Enjoy the taste of mango.</p>
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="crispy potato.jpg" alt="Crispy potato chips">
+
+                    <div class="slide-caption">
+                        <h3>Crunchy Happiness!</h3>
+                        <p>Perfect snacks for every mood.</p>
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="crispy crackers.jpg" alt="Fresh crispy crackers">
+
+                    <div class="slide-caption">
+                        <h3>Snack Time!</h3>
+                        <p>Delicious bites, happy moments.</p>
+                    </div>
+
+                </div>
+
+                <div class="slide">
+
+                    <img src="laddoo.jpg" alt="laddoo">
+
+                    <div class="slide-caption">
+                        <h3>Sweet and Delicious</h3>
+                        <p>Make every moment a sugary-delight,<br>
+                            one bite and smile at a time. .</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Slider Navigation Dots -->
+
+            <div class="slider-dots">
+
+                <button class="dot active" data-slide="0" aria-label="Show slide 1"></button>
+
+                <button class="dot" data-slide="1" aria-label="Show slide 2"></button>
+
+                <button class="dot" data-slide="2" aria-label="Show slide 3"></button>
+
+                <button class="dot" data-slide="3" aria-label="Show slide 4"></button>
+
+                <button class="dot" data-slide="4" aria-label="Show slide 5"></button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES SECTION ================= -->
+
+    <section class="features">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-cookie-bite"></i>
+
+            <div>
+                <h3>Fresh Products</h3>
+                <p>Freshness in every bite.</p>
+            </div>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-tags"></i>
+
+            <div>
+                <h3>Affordable Prices</h3>
+                <p>Delicious food at great prices.</p>
+            </div>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-truck"></i>
+
+            <div>
+                <h3>Easy Ordering</h3>
+                <p>Order your favourites easily.</p>
+            </div>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-face-smile"></i>
+
+            <div>
+                <h3>Happy Customers</h3>
+                <p>Your smile is our happiness.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about section-padding" id="about">
+
+        <div class="about-image">
+
+            <img src="fritters.jpg" alt="Fresh and delicious snacks">
+
+            <div class="about-badge">
+
+                <h3>100%</h3>
+
+                <p>Love & Taste</p>
+
+            </div>
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-subtitle">About SweetCrave</span>
+
+            <h2>
+                Bringing sweetness<br>
+                to your <span>special moments.</span>
+            </h2>
+
+            <p>
+                Welcome to SweetCrave, your favourite destination
+                for delicious sweets, crispy snacks and refreshing
+                cold drinks.
+            </p>
+
+            <p>
+                We believe that every celebration deserves something
+                special. Whether you want traditional sweets, evening
+                snacks or a refreshing drink, we have something
+                delicious for every mood.
+            </p>
+
+            <div class="about-points">
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Quality products
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Affordable prices
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Easy online ordering
+                </div>
+
+            </div>
+
+            <a href="#sweets" class="btn">
+                Explore Our Products
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SWEETS SECTION ================= -->
+
+    <section class="products-section section-padding" id="sweets">
+
+        <div class="section-heading">
+
+            <span class="section-subtitle">Our Delicious Collection</span>
+
+            <h2>Sweet <span>Delights</span></h2>
+
+            <p>
+                Make every occasion sweeter with our delicious
+                collection of sweets.
+            </p>
+
+        </div>
+
+        <!-- Sweet Products will be added using JavaScript -->
+
+        <div class="product-grid" id="sweetsGrid">
+
+            <!-- JavaScript will display sweets here -->
+
+        </div>
+
+        <div class="price-note">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Sweet Price: 500g = ₹250 | 1kg = ₹1000
+
+        </div>
+
+    </section>
+
+    <!-- ================= SNACKS SECTION ================= -->
+
+    <section class="products-section snacks-section section-padding" id="snacks">
+
+        <div class="section-heading">
+
+            <span class="section-subtitle">Something Crispy & Tasty</span>
+
+            <h2>Our <span>Snacks</span></h2>
+
+            <p>
+                Enjoy crispy, crunchy and delicious snacks
+                with your friends and family.
+            </p>
+
+        </div>
+
+        <!-- Snack Products will be added using JavaScript -->
+
+        <div class="product-grid" id="snacksGrid">
+
+            <!-- JavaScript will display snacks here -->
+
+        </div>
+
+        <div class="price-note">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Snack Price: ₹20 per piece
+
+        </div>
+
+    </section>
+
+    <!-- ================= COLD DRINKS SECTION ================= -->
+
+    <section class="products-section drinks-section section-padding" id="drinks">
+
+        <div class="section-heading">
+
+            <span class="section-subtitle">Cool Refreshments</span>
+
+            <h2>Cold <span>Drinks</span></h2>
+
+            <p>
+                Refresh yourself with our favourite cold drinks
+                and refreshing beverages.
+            </p>
+
+        </div>
+
+        <!-- Cold Drink Products will be added using JavaScript -->
+
+        <div class="product-grid" id="drinksGrid">
+
+            <!-- JavaScript will display cold drinks here -->
+
+        </div>
+
+        <div class="price-note">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            500ml = ₹50 | 1 Litre = ₹100
+
+        </div>
+
+    </section>
+
+    <!-- ================= SPECIAL OFFER SECTION ================= -->
+
+    <section class="offer-section">
+
+        <div class="offer-content">
+
+            <span>Something Delicious Is Waiting!</span>
+
+            <h2>
+                Happiness is just<br>
+                one bite away.
+            </h2>
+
+            <p>
+                Explore our delicious collection and order
+                your favourites today.
+            </p>
+
+            <a href="#sweets" class="btn">
+                Order Now
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SHOPPING CART ================= -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+
+            <h2>
+                <i class="fa-solid fa-cart-shopping"></i>
+                Your Cart
+            </h2>
+
+            <button id="closeCartBtn" aria-label="Close cart">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Cart Products -->
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="empty-cart">
+
+                <i class="fa-solid fa-basket-shopping"></i>
+
+                <h3>Your cart is empty!</h3>
+
+                <p>Add something delicious to your cart.</p>
+
+            </div>
+
+        </div>
+
+        <!-- Cart Total -->
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>Subtotal</span>
+
+                <span id="cartSubtotal">₹0</span>
+
+            </div>
+
+            <div class="cart-total grand-total">
+
+                <span>Total Amount</span>
+
+                <span id="cartTotal">₹0</span>
+
+            </div>
+
+            <button class="btn checkout-btn" id="checkoutBtn">
+
+                Proceed to Order
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= CONTACT / ORDER SECTION ================= -->
+
+    <section class="contact section-padding" id="contact">
+
+        <div class="section-heading">
+
+            <span class="section-subtitle">We Are Here For You</span>
+
+            <h2>Place Your <span>Order</span></h2>
+
+            <p>
+                Fill in your details below to order your
+                favourite sweets, snacks and drinks.
+            </p>
+
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+
+            <div class="contact-info">
+
+                <h3>Let's Make Your Day Sweeter!</h3>
+
+                <p>
+                    Have questions or want to place an order?
+                    Send us your details and we will get in touch.
+                </p>
+
+                <div class="contact-detail">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+
+                        <h4>Our Location</h4>
+
+                        <p>Enter Your Shop Address Here</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+
+                        <h4>Phone Number</h4>
+
+                        <p>Enter Your Phone Number</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+
+                        <h4>Email Address</h4>
+
+                        <p>Enter Your Email Address</p>
+
+                    </div>
+
+                </div>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Customer Order Form -->
+
+            <div class="contact-form">
+
+                <h3>Customer Details</h3>
+
+                <form id="orderForm">
+
+                    <div class="input-group">
+
+                        <label for="customerName">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="customerName" name="customerName" placeholder="Enter your full name"
+                            required minlength="2">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="customerPhone">
+                            Phone Number
+                        </label>
+
+                        <input type="tel" id="customerPhone" name="customerPhone" placeholder="Enter your phone number"
+                            pattern="[0-9]{10}" maxlength="10" required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="customerAddress">
+                            Delivery Address
+                        </label>
+
+                        <textarea id="customerAddress" name="customerAddress" rows="3"
+                            placeholder="Enter your complete delivery address" required></textarea>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label for="orderMessage">
+                            Special Instructions (Optional)
+                        </label>
+
+                        <textarea id="orderMessage" name="orderMessage" rows="3"
+                            placeholder="Any special instructions?"></textarea>
+
+                    </div>
+
+
+                    <!-- Payment Method -->
+                    <div class="upi-payment">
+                        <h3>Pay Using UPI</h3>
+
+                        <img id="upiQrImage" alt="UPI Payment QR Code"
+                            style="display:none; width:220px; margin:15px auto;">
+
+                        <button type="button" id="upiPayBtn" class="btn">
+                            Generate UPI QR Code
+                        </button>
+
+                        <a id="upiAppLink" href="#" class="btn" style="display:none; margin-top:10px;">
+                            Open UPI App
+                        </a>
+
+                        <p>Scan the QR code using Google Pay, PhonePe or Paytm.</p>
+                    </div>
+
+                    <!-- Order Summary -->
+
+                    <div class="form-total">
+
+                        <span>Your Order Total</span>
+
+                        <strong id="formTotal">₹0</strong>
+
+                    </div>
+
+                    <button type="submit" class="btn submit-btn" id="submitOrderBtn">
+
+                        Place My Order
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER SECTION ================= -->
+
+    <section class="newsletter">
+
+        <div>
+
+            <h2>Sweet Moments, Happy Hearts!</h2>
+
+            <p>
+                Thank you for choosing SweetCrave.
+                We look forward to serving you!
+            </p>
+
+        </div>
+
+        <a href="#sweets" class="btn">
+            Explore Menu
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <a href="#home" class="footer-logo">
+
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    Sweet<span>Crave</span>
+
+                </a>
+
+                <p>
+                    Making every moment special with delicious
+                    sweets, crispy snacks and refreshing drinks.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About Us</a>
+
+                <a href="#sweets">Sweets</a>
+
+                <a href="#snacks">Snacks</a>
+
+                <a href="#drinks">Cold Drinks</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Our Categories</h3>
+
+                <a href="#sweets">Delicious Sweets</a>
+
+                <a href="#snacks">Crispy Snacks</a>
+
+                <a href="#drinks">Cold Drinks</a>
+
+                <a href="#contact">Place An Order</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    Your Phone Number
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    Your Email Address
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Your Shop Address
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Copyright &copy; 2026 SweetCrave.
+                All Rights Reserved.
+            </p>
+
+            <p>
+                Made with <i class="fa-solid fa-heart"></i>
+                for Sweet Lovers.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Toast Notification -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastMessage">Product added successfully!</span>
+
+    </div>
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
